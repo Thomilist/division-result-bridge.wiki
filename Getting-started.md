@@ -22,9 +22,10 @@ Further requirements include:
 * Internet connection
 * Support for the x86_64 CPU instruction set
 
-The client itself takes up less than 100 MB of storage space, and intermediate files contribute only a negligible amount. Should you wish to save log files as well, the space requirement increases slightly, but under normal circumstances, the logs take up a negligible amount of space.
+The client itself takes up less than 100 MB of storage space, and intermediate files contribute only a negligible amount. Should you wish to save log files as well, the space requirements depend on client usage, but under normal circumstances, the logs take up a negligible amount of space.
 
-The client uses the internet connection to upload results to the server. A stable connection is obviously preferable, but occasional drop-outs are not an issue; the latest results will simply be delayed until the connection is reestablished. The client does not need to be hosted on a machine with a publicly-visible IP address. It can even run on mobile data behind [CGNAT](https://en.wikipedia.org/wiki/Carrier-grade_NAT).
+The client needs the internet connection to upload results to the server. A stable connection is obviously preferable, but occasional drop-outs are not an issue; the latest results will simply be delayed until the connection is reestablished. The client does not need to be hosted on a machine with a publicly-visible IP address. It can even run on mobile data behind [CGNAT](https://en.wikipedia.org/wiki/Carrier-grade_NAT), as is often required at orienteering events.
 
-If your CPU does not natively support x86_64, it may still be possible to run the program through an emulation layer. Alternatively, the program can be compiled from source with an appropriate C++ compiler.
+If your CPU does not natively support x86_64, it may still be possible to run the client through an emulation layer. Alternatively, the source code is freely available, allowing you to compile it with a C++ compiler targeting the native architecture of your CPU.
 
+All good so far? Then let's [continue](https://github.com/Thomilist/division-result-bridge/wiki/Install-the-client)!
