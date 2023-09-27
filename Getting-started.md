@@ -28,4 +28,4 @@ The client needs the internet connection to upload results to the server. A stab
 
 If your CPU does not natively support x86_64, it may still be possible to run the client through an emulation layer. Alternatively, the source code is freely available, allowing you to compile it with a C++ compiler targeting the native architecture of your CPU.
 
-All good so far? Then let's [continue](https://github.com/Thomilist/division-result-bridge/wiki/Install-the-client)!
+Next: [Install the client](https://github.com/Thomilist/division-result-bridge/wiki/Install-the-client)
