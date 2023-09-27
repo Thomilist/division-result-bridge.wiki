@@ -12,15 +12,15 @@ This is the client's main window, where most of the action happens. It consists 
 
 # Connect to the server
 
-The web server pane contains fields and buttons relating to the online side of things. The web server address should already be filled in with a suggestion. If you're lucky, an instance of [division-result-server](https://github.com/Thomilist/division-result-server) will be live on that address. To find out, simply press the `Test` button. The server should respond with a `404 Not Found` status, informing you that no competition exists with ID 0:
+The web server pane contains fields and buttons relating to the online side of things. The web server address should already be filled out with a suggestion. If you're lucky, an instance of [division-result-server](https://github.com/Thomilist/division-result-server) will be live on that address. To find out, simply press the `Test` button. The server should respond with a `404 Not Found` status, informing you that no competition exists with ID 0:
 
 ![The server responding with 404 Not Found](https://github.com/Thomilist/division-result-bridge/assets/66553086/c6a66697-a9e7-46e8-aa6a-c5460b3e7456)
 
 This is technically an error message, but in this case, it's good news: The server is live and well! It just didn't have a competition with the provided ID, but that was the expected outcome.
 
-If, however, you received a response with the status `Request Failed` and a message along the lines of "could not resolve host", then you weren't so lucky, but you do have a few options: If there is *supposed* to be a server available at that address, you could try to contact the server administrator for help. If not, perhaps you know someone else who is hosting a suitable server that you could use instead. And finally, *you* could be the server administrator by going down the self-hosting path or managing an instance on a cloud computing provider. Setting up a server is much more involved than installing the client, and it must be hosted on a machine with a fixed and publicly-visible IP address. Check out the [server documentation](https://github.com/Thomilist/division-result-server/wiki) for more details.
+If, however, you received a response with the status `Request Failed` and a message along the lines of `could not resolve host`, then you weren't so lucky. No server was active on that address, but you do have a few options: If there is *supposed* to be a server available at that address, you could try to contact the server administrator for help. If not, perhaps you know someone else who is hosting a suitable server that you could use instead. And finally, *you* could be the server administrator by going down the self-hosting path or managing an instance on a cloud computing provider. Setting up a server is much more involved than installing the client, and it must be hosted on a machine with a fixed and publicly-visible IP address. Check out the [server documentation](https://github.com/Thomilist/division-result-server/wiki) for more details.
 
-# Local Configuration
+# Local configuration
 
 Once you have successfully connected to the server, move down to the local configuration pane.
 
@@ -28,11 +28,11 @@ The first field here is for the working directory. Specify one by clicking the `
 
 The next field tells the client where to look for an installation of [Divisionsmatchberegning](https://github.com/AndersKlinting/divisionsmatchberegning). Ensure that you have the correct version of `Divisionsmatchberegning` installed so that the points are calculated according to the current division match rules. Then, click the `...` button next to the field and navigate to `Divisionsmatch.exe`. This should take care of the `Invalid Path` warning that we ignored earlier.
 
-Finally, the address to [MeOS's information server](https://www.melin.nu/meos/en/show.php?base=4200&id=4242) must be provided. The client extracts results from MeOS through the information server API. The information server is started from your competition's Services tab. If the information server and the client are running on the same computer, the default settings should work without any firewall configuration. In this case, the suggested address (`http://localhost:2009/meos`) can be left as is. Of course, the information server could be hosted on any computer on the local network or indeed the internet, although this may require some additional network configuration.
+Finally, the address to [MeOS's information server](https://www.melin.nu/meos/en/show.php?base=4200&id=4242) must be provided. The client extracts results from MeOS through the information server API. The information server is started in MeOS from your competition's Services tab. If the information server and the client are running on the same computer, the default settings should work without any firewall configuration. In this case, the suggested address (`http://localhost:2009/meos`) can be left as is. Of course, the information server could be hosted on any computer on the local network or indeed the internet, although this may require some additional network configuration.
 
 # Logging
 
-The log pane on the right is your main viewport into the states and actions of the client and server. Whenever the client communicates with external programs and services, responses and outcomes are displayed in the log. In addition to being displayed in the log pane, the log can be saved to the woriking directory, either in HTML (identical to the displayed log), plain text or both. Each log entry consists of three components: timestamp, status line and message.
+The log pane on the right is your main viewport into the states and actions of the client and server. Whenever the client communicates with external programs and services or performs critical, internal tasks, responses and outcomes are displayed in the log. In addition to being displayed in the log pane, the log can be saved to the working directory, either in HTML (identical to the displayed log), plain text or both. Each log entry consists of three components: timestamp, status line and message.
 
 The timestamp displays the local time at which the log entry was emitted. It follows the format `yyyy-MM-dd HH:mm:ss` as suggested by the [ISO 8601 standard](https://www.iso.org/iso-8601-date-and-time-format.html).
 
@@ -42,12 +42,12 @@ The status line contains a lot of information. First, the colour corresponds to 
 | ------ | ------- | --------------------------------------------------------------- |
 | Blue   | Info    | Non-critical information, such as a new version being available |
 | Green  | Success | An action or request was carried out successfully               |
-| Orange | Warning | Something is not right, and you should probably fix it          |
+| Orange | Warning | Something is not right, and you should probably have a look          |
 | Red    | Error   | Something went wrong, and the action or request failed          |
 
 The text of the status line can be divided into three parts: source, action and result. The source indicates the software or service that produced the log entry. Examples include `Internal` (for the client), `MeOS` and `Web Server`. The action briefly describes what was attempted, and finally, the result is a short description of the outcome. 
 
-The third component of a log entry is the message. For errors and warnings, this is typically a slightly more detailed description of the result. Otherwise, the message can contain formatted content or data, or maybe a link to the download page for a new version. Formatted content or data is usually wrapped in HTML, XML or JSON. However, the HTML and XML bodies that the client typically receives are rather large, so these are excluded from the log.
+The third component of a log entry is the message. For errors and warnings, this is typically a slightly more detailed description of the result. Otherwise, the message can contain formatted content or data, or maybe a link to the download page for a new version. Formatted content or data is usually wrapped in HTML, XML or JSON. However, the HTML and XML bodies that the client typically receives are rather large and of limited communicative value, so these are excluded from the log.
 
 The client communicates with MeOS and the server via HTTP, which provides [standardised responses](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status). Log entries formed from HTTP responses show the status code and text as the result in the status line.
 
