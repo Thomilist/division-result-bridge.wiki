@@ -1,4 +1,4 @@
-Velkommen til dokumentationen for `division-result-bridge`. Her kan du finde information om brugen af programmet.
+Velkommen til dokumentationen for `division-result-bridge`. Her kan du finde information om brugen af programmet for arrangører af divisionsmatcher.
 
 * [Kom i gang](https://github.com/Thomilist/division-result-bridge/wiki/Kom-i-gang)
 
