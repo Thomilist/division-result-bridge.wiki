@@ -28,4 +28,4 @@ Klienten bruger internetforbindelse til at uploade resultater til serveren. Det 
 
 Hvis din computers processor ikke understøtter x86_64 direkte, kan klienten muligvis køres via emulering. Ellers er koden frit tilgængelig, så du kan kompilere den med en C++ compiler, der passer til din processors arkitektur.
 
-Alt OK indtil videre? Så lad os [fortsætte](https://github.com/Thomilist/division-result-bridge/wiki/Installer-klienten)!
+Næste: [Installer klienten](https://github.com/Thomilist/division-result-bridge/wiki/Installer-klienten)
