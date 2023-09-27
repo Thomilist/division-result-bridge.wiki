@@ -2,7 +2,7 @@ Er du arrangør af en divisionsmatch i dansk orientering, og ønsker du at udgiv
 
 # Terminologi
 
-`division-result-bridge` er klienten i en klient-server løsning, hvor serveren udgøres af [division-result-server](https://github.com/Thomilist/division-result-server). Fremover vil `division-result-bridge` blive omtalt *klienten*, mens `division-result-server` vil være *serveren*.
+Siderne her beskriver `division-result-bridge`, som er klienten i en klient-server løsning, hvor serveren udgøres af [division-result-server](https://github.com/Thomilist/division-result-server). Fremover vil `division-result-bridge` blive omtalt *klienten*, mens `division-result-server` vil være *serveren*.
 
 Divisionsmatcharrangøren benytter klienten til at koordinere produktionen af divisionsresultater, og til at kommunikere med serveren i forbindelse med opsætning af konkurrencen og upload af resultater. Serveren opbevarer konkurrencedata, herunder metadata og resultater, og udbyder en hjemmeside, som løbere og andre interesserede kan tilgå resultaterne på.
 
@@ -14,7 +14,7 @@ Anvendelse af klienten antager en opstilling bestående af de følgende stykker 
 * [Divisionsmatchberegning](https://github.com/AndersKlinting/divisionsmatchberegning) til beregning af divisionsmatchpoint
 * Et eksemplar af [serveren](https://github.com/Thomilist/division-result-server) tilgængeligt på internettet
 
-Programmet er blevet testet med MeOS 3.7SD og Divisionsmatchberegning 2023.0.0 på Windows 10, men nyere version *bør* også virke.
+Programmet er blevet testet med MeOS 3.7SD og Divisionsmatchberegning 2023.0.0 på Windows 10, men nyere versioner *bør* også virke.
 
 Yderligere krav omfatter:
 
