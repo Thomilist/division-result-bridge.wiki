@@ -72,7 +72,7 @@ Oh no! Your competition page displays nothing but a disappointing message? To be
 
 The default setting, `PRIVATE`, means the server will not show your competition page to anyone, even if they're on the right address. On the other hand, the page *does* show up when the visibility is set to `HIDDEN`, but it can only be found with the direct link. Setting it to `PUBLIC` adds to this, making your competition show up on the front page lists as well.
 
-During testing, I like to keep my competition `HIDDEN`. Once I'm satisfied with the configuration, I change it to `PUBLIC` - preferably at least a few days before the competition date, such as when a bulletin containing a link to the competition is published.
+During testing, I like to keep my competition `HIDDEN`. This means I can verify that the competition looks right in the browser, but people won't randomly stumble over a half-finished effort. Once I'm satisfied with the configuration, I change it to `PUBLIC` - preferably at least a few days before the competition date, such as when a bulletin containing a link to the competition is published.
 
 The `PRIVATE` setting is included as a conservative starting point. In the absence of a proper delete function, setting your competition to `PRIVATE` fulfills this purpose somewhat, with the added bonus that you can always "undelete" your competition again.
 
@@ -82,9 +82,13 @@ For now, change the visibility setting to `HIDDEN` and press the `Update Metadat
 
 There are a few different ways to save and load configurations, and you've actually already met the first one: Loading a fresh competition upon creation. Neat, but not much use once you've gotten started. Fortunately, the other methods are more broadly applicable.
 
+## Automatic saves
+
 Whenever you close the client, all settings are saved automatically. Competition metadata, paths, addresses, logging options... Even the size and position of the window! On Windows, these are stored in the Windows registry, and they are always loaded at startup. If settings aren't found in the registry at startup, such as when you first open the client, default values are loaded instead. Thus, a "factory reset" can be accomplished by deleting the registry keys in `Computer\HKEY_CURRENT_USER\SOFTWARE\Thomilist\division-result-bridge`. Just make sure you don't delete something important, such as the last copies of your competition ID and password!
 
-The automatic saves are convenient, but they are bound to one device. What if you wish to transfer a configuration to another computer? Sure, you could manually redo the whole setup using the original as a reference, but that's slow and error-prone. Instead, head to the `File` menu in the top left. You should see two items under this menu: `Import configuration` and `Export configuration`, and they do exactly what their names would suggest.
+## Manual exports
+
+The automatic saves are convenient, but they are bound to one device. What if you wish to transfer a configuration to another computer? Sure, you could manually redo the whole setup using the original as a reference, but that's slow and error-prone. Instead, head to the `File` menu in the top left. You should see two items under this menu, `Import configuration` and `Export configuration`, and they do exactly what their names would suggest.
 
 Let's select `Export configuration`. You'll be asked to choose a destination on your filesystem and a name for your configuration file. Any location that the client has write permissions for will suffice. I suggest placing it with your other event files. Once you hit `Save`, a JSON file with your configuration will be written. Not *all* settings are saved in this way, however. Things like window geometry and logging options are omitted, as these are bound to users and computers more so than competitions. If you want to see exactly what the configuration file contains, feel free to open it with a plain text editor or even a browser. Just be careful not to edit the file, as it's only intended to be written and loaded by the client - even small changes may cause errors when loaded.
 
