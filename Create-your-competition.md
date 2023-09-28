@@ -76,8 +76,22 @@ For now, change the visibility setting to `HIDDEN` and press the `Update Metadat
 
 # Save and load configurations
 
+There are a few different ways to save and load configurations, and you've actually already met the first one: Loading a fresh competition upon creation. Neat, but not much use once you've gotten started. Fortunately, the other methods are more broadly applicable.
 
+Whenever you close the client, all settings are saved automatically. Competition metadata, paths, addresses, logging options... Even the size and position of the window! On Windows, these are stored in the Windows registry, and they are always loaded at startup. If settings aren't found in the registry at startup, such as when you first open the client, default values are loaded instead. Thus, a "factory reset" can be accomplished by deleting the registry keys in `Computer\HKEY_CURRENT_USER\SOFTWARE\Thomilist\division-result-bridge`. Just make sure you don't delete something important, such as the last copies of your competition ID and password!
+
+The automatic saves are convenient, but they are bound to one device. What if you wish to transfer a configuration to another computer? Sure, you could manually redo the whole setup using the original as a reference, but that's slow and error-prone. Instead, head to the `File` menu in the top left. You should see two items under this menu: `Import configuration` and `Export configuration`, and they do exactly what their names would suggest.
+
+Let's select `Export configuration`. You'll be asked to choose a destination on your filesystem and a name for your configuration file. Any location that the client has write permissions for will suffice. I suggest placing it with your other event files. Once you hit `Save`, a JSON file with your configuration will be written. Not *all* settings are saved in this way, however. Things like window geometry and logging options are omitted, as these are bound to users and computers more so than competitions. If you want to see exactly what the configuration file contains, feel free to open it with a plain text editor or even a browser. Just be careful not to edit the file, as it's only intended to be written and loaded by the client - even small changes may cause errors when loaded.
+
+Speaking of loading, how about we try the other item: `Import configuration`. First, change a few values in the main window, such as the competition name or organiser. That way, we can tell if the import did anything. Then, select `Import configuration` and navigate to the JSON file we created just a moment ago. You should see the competition data revert back to the way it was when we exported the configuration.
+
+Exporting and importing configuration files is the intended way to transfer settings between different computers, and configuration files can also serve as a sort of backup of your competition settings - including the competition ID and the password.
+
+Since configuration files also include paths, such as the working directory and paths to division configuration files, your configuration may not be valid when importing on a different computer. Drive letters, directory structures and filenames must all match, which is rather unlikely. Therefore, the client attempts to validate the paths for you, both on startup and configuration import. One or more warnings will be printed to the log if it thinks the paths will cause issues.
+
+Additionally, configuration files contain a bit of source and version information. If you import a configuration file from an older client version, a warning will be logged, reminding you to ensure that the import had the desired outcome. If, however, the source information is missing entirely from the configuration file, the import will be cancelled. This is to ensure that the file is actually relevant, since the JSON format is used for a wide variety of purposes.
 
 ---
 
-Next: []()
+Next: [Upload results](https://github.com/Thomilist/division-result-bridge/wiki/Upload-results)
