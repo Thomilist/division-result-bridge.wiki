@@ -18,4 +18,4 @@ The client can check for new releases, which happens at program startup (at most
 
 ---
 
-Next: [Connect to the server](https://github.com/Thomilist/division-result-bridge/wiki/Connect-to-the-server)
+Next: [Initial configuration](https://github.com/Thomilist/division-result-bridge/wiki/Initial-configuration)
