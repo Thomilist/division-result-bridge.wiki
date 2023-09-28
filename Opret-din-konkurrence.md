@@ -1,3 +1,7 @@
+🇬🇧 [*Read this page in English*](https://github.com/Thomilist/division-result-bridge/wiki/Create-your-competition)
+
+---
+
 Forrige: [Indledende konfiguration](https://github.com/Thomilist/division-result-bridge/wiki/Indledende-konfiguration)
 
 ---
