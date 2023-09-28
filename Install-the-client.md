@@ -16,7 +16,7 @@ Extraction of the ZIP-file yields a single folder, which contains the client pro
 
 # Updating
 
-The client can check for new releases, which happens at program startup (at most once daily) or when triggered manually by the user. Updating to the new version is as primitive as the initial installation: Simply download the new version and use that one instead. You can even delete the old version, since settings are stored in the Windows registry and in user-exported config files - not in the program folder. Just make sure any shortcuts are updated to reference the new version.
+The client can check for new releases, which happens at program startup (at most once daily) or when triggered manually by the user through the `Help` menu. Updating to the new version is as primitive as the initial installation: Simply download the new version and use that one instead. You can even delete the old version, since settings are stored in the Windows registry and in user-exported config files - not in the program folder. Just make sure any shortcuts are updated to reference the new version.
 
 ---
 
