@@ -1,7 +1,5 @@
 🇩🇰 [*Læs denne side på dansk...*](https://github.com/Thomilist/division-result-bridge/wiki/Indledende-konfiguration)
 
----
-
 Previous: [Install the client](https://github.com/Thomilist/division-result-bridge/wiki/Install-the-client)
 
 ---
