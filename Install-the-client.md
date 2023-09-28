@@ -1,7 +1,5 @@
 🇩🇰 [*Læs denne side på dansk...*](https://github.com/Thomilist/division-result-bridge/wiki/Installer-klienten)
 
----
-
 Previous: [Getting started](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started)
 
 ---
