@@ -1,3 +1,7 @@
+🇩🇰 [*Læs denne side på dansk...*](https://github.com/Thomilist/division-result-bridge/wiki/Kom-i-gang)
+
+---
+
 Are you organising a Danish orienteering division match, and do you want to publish division results live and online? You've come to the right place!
 
 # Terminology
