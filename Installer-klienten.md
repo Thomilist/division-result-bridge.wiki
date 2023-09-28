@@ -6,7 +6,7 @@ Forrige: [Kom i gang](https://github.com/Thomilist/division-result-bridge/wiki/K
 
 # Frisk installation
 
-Klientens installationsproces er lidt primitiv, men det er ganske let.
+Klientens installationsproces er lidt primitiv, men den er ganske simpel.
 
 Start med at hente den seneste version fra [release-siden](https://github.com/Thomilist/division-result-bridge/releases/latest/). Under Assets skulle der gerne være en ZIP-fil, hvis navn begynder med `division-result-bridge`:
 
