@@ -58,7 +58,47 @@ Du vil formentlig også gerne offentliggøre klasseresultater live, og til det b
 
 # Overfør ændringer til serveren
 
+Alt det nye metadata kan overføres til konkurrencen på serveren med et enkelt klik på `Update Metadata`-knappen. Dermed sendes en anmodning til serveren, som indeholder alt det metadata, der i øjeblikket vises i hovedvinduet, herunder data angivet i Competition- og Divisions-panelerne, samt konkurrence-ID'et til [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en). Prøv det! Server skulle gerne svare tilbage med den opdaterede konkurrences metadata pakket ind i JSON-syntaks. Så kan du se dine ændringer i browseren ved at trykke på `View In Browser`-knappen.
+
 ## Synlighed
+
+Åh nej... Konkurrencesiden viser kun en skuffende besked i stedet for din konkurrence? Det er faktisk helt som forventet, hvis jeg skal være ærlig, for det giver en god mulighed for at illustrere effekten af synlighedsindstillingen. Der er tre synlighedsniveauer:
+
+| Niveau    | Beskrivelse                                             |
+| --------- | ------------------------------------------------------- |
+| `PUBLIC`  | Synlig på både forsiden og konkurrencesiden             |
+| `HIDDEN`  | Kun synlig på konkurrencesiden (kræver et direkte link) |
+| `PRIVATE` | Ikke synlig (standard)                                  |
+
+Når synligheden som udgangspunkt er sat til `PRIVATE`, så betyder det, at serveren slet ikke viser konkurrencen til nogen some helst - også selvom de har den rigtige adresse. Ændres den til `HIDDEN`, vil konkurrencen derimod kunne ses, men det kræver et direkte link at finde dertil. `PUBLIC` udvider synligheden yderligere ved også at vise konkurrencen på serverens forside.
+
+Til test kan det være rart at benytte `HIDDEN`. Dermed kan man tjekke, at konkurrencen ser rigtigt ud i browseren, uden at folk tilfældigt støder på en halvfærdig indsats. Når konfigurationen er i orden, kan man så skifte til `PUBLIC` - og helst nogle dage før konkurrencen, så den er klar, hvis man fx sætter et link dertil i instruktionen.
+
+Det sidste synlighedsniveau, `PRIVATE`, er inkluderet som et konservativt udgangspunkt. Da konkurrencer ikke kan slettes fra serveren, kan den dog også fungere som en form for slettefunktion, men med mulighed for at "annullere sletningen" på ethvert tidspunkt.
+
+Med det på plads, kan vi ændre synligheden. Lad os foreløbigt sætte den til `HIDDEN` og trykke på `Updata Metadata`-knappen en gang til. Nu skulle du gerne være i stand til at se konkurrencen i browseren.
+
+# Gem og indlæs konfigurationer
+
+Der er flere forskellige måder, hvorpå du kan gemme og indlæse konfigurationer. Faktisk har du allerede mødt den første: Indlæsning af en frisk konkurrence i forbindelse med oprettelsen. Fint nok, men ikke vildt spændende, når først man er i gang. Heldigvis kan de andre metoder bruges til lidt mere.
+
+## Automatisk lagring
+
+Når du lukker klienten, bliver alle indstillinger automatisk gemt, inklusive konkurrencens metadata, filstier, netværksadresser, logningsindstillinger og endda vinduets størrelse og position. På Windows bliver disse gemt i registreringsdatabasen, og de bliver altid indlæst, når klienten åbnes. Indstillingerne har også standardværdier, som kommer i spil, hvis en værdi ikke kan findes i registreringsdatabasen - fx første gang klienten åbnes. En "fabriksgendannelse" kan altså opnås ved at slette dataet under `Computer\HKEY_CURRENT_USER\SOFTWARE\Thomilist\division-result-bridge`. Vær dog forsigtig med ikke at slette noget vigtigt, såsom den sidste kopi af konkurrencens ID og password!
+
+## Manuel eksport
+
+Den automatiske lagring er bekvem, men den rækker ikke ud over den enkelte computer. Hvad gør du så, hvis du vil overføre en konfiguration til en anden computer? Tjo, du kunne jo selvfølgelig "kopiere" opsætningen manuelt ved at bruge originalen som reference, men det er langsomt og risikerer fejl. I stedet bør du bevæge dig op i venstre hjørne, hvor der under `File`-menuen findes to handlinger: `Import configuration` og `Export configuration`. Ikke overraskende kan de bruges til import og eksport af konfigurationsfiler.
+
+Lad os starte med at vælge `Export configuration`. Vælg en destination på filsystemet og giv filen et navn. Det kan være enhver placering, som klienten har skriverettigheder til, men det giver god mening at placere filen sammen med andre stævnerelevante filer. Med et klik på `Save` bliver en JSON-fil med din konfiguration genereret. Den indeholder dog ikke *alle* indstillinger. Ting some vinduets geometri og logningsindstillinger gemmes ikke heri, da de har mere med brugeren eller computeren at gøre end med konkurrencen. Hvis du vil se, hvad konfigurationsfilen helt præcist indeholder, kan du åbne den med en teksteditor eller endda en browser. Bare sørg for, at du ikke redigerer filen, da den kun er tiltænkt skrivning og læsning via klienten - selv små fejl kan forårsage fejl ved indlæsning.
+
+Og når nu vi snakker om indlæsning, kan vi lige så godt prøve den anden handling: `Import configuration`. Lad os først ændre nogle værdier i hovedvinduet, såsom konkurrencens navn eller arrangør, så vi kan se, om importen har nogen effekt. Vælg derefter `Import configuration` og udpeg den JSON-fil, vi netop fik lavet. Konkurrencens data skulle gerne vende tilbage til tilstanden ved eksport.
+
+Eksport og import af konfigurationsfilerne er den tiltænkte måde at overføre indstillinger mellem forskellige computere på. Derudover kan konfigurationsfiler også fungere som en form for backup af konkurrencens indstillinger - herunder dens ID og password.
+
+Konfigurationsfiler indeholder også filstier, fx til at udpege arbejdsmappen og divisionskonfigurationsfilerne. Ved overførsel på tværs af computere er filstierne kun korrekte, hvis både drevbogstav, mappestruktur og filnavn er identiske på de involverede computere. Det er dog sjældent tilfældet. Derfor forsøger klienten at validere stierne for dig, både ved opstart og import, så du bliver advaret, hvis filstierne er problematiske.
+
+Derudover inkluderer konfigurationsfiler også lidt data om deres kilde og version. Skulle du importere en konfigurationsfil fra en ældre klientversion, bliver du med en advarsel påmindet om at dobbelttjekke værdierne efter import. Konfigurationsimport kan dog kun gennemføres, hvis kildeinformationen er til stede og korrekt. Dermed sikres det, at filen faktisk er relevant, da JSON-formatet benyttes til mange forskellige formål.
 
 ---
 
