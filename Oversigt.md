@@ -1,4 +1,4 @@
-<img src="https://flagcdn.com/gb.svg" alt="<img src=" https:="" flagcdn.com="" gb.svg"="" style="width: 0.9em; padding: 0 0.05em">" style="width: 0.9em; padding: 0 0.05em"> [*Read this page in English*](https://github.com/Thomilist/division-result-bridge/wiki/Overview)
+🇬🇧 [*Read this page in English*](https://github.com/Thomilist/division-result-bridge/wiki/Overview)
 
 ---
 
