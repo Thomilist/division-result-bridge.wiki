@@ -12,7 +12,7 @@ Dobbelttjek at du har den korrekte webserveradresse. Klik dernæst på `Create N
 
 Dialogboksen beder dig om at udfylde et enkelt felt: konkurrencens password. Det skal du bruge, når du vil modificere konkurrencen på serveren, fx ved ændring af metadata eller upload af nye resultater. Det kan ikke ændres senere, så vælg med omhu.
 
-⚠️ **Vær opmærksom på, at konkurrences password håndteres i rå tekst. Det er på *intet* tidspunkt krypteret, hverken ved overførsel eller under lagring. Derfor bidrager det *intet* til sikkerheden, og det er yderst kritisk - *mere end normalt* - at du *ikke* genanvender et password fra en anden tjeneste. Dets *eneste* formål er at forhindre utilsigtet adgang til konkurrence.**
+⚠️ **Vær opmærksom på, at konkurrencens password håndteres i rå tekst. Det er på *intet* tidspunkt krypteret, hverken ved overførsel eller under lagring. Derfor bidrager det *intet* til sikkerheden, og det er yderst kritisk - *mere end normalt* - at du *ikke* genanvender et password fra en anden tjeneste. Dets *eneste* formål er at forhindre utilsigtet adgang til konkurrence.**
 
 Når du har indtastet et password, kan du anmode om et konkurrence-ID fra serveren. Så skulle serveren gerne oprette en ny konkurrence i databasen med et tilgængeligt ID, og indstille dens password til det, du sendte. Herefter sender den det nye konkurrence-ID tilbage, og klienten viser det i en ny dialogboks:
 
