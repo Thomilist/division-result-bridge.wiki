@@ -1,4 +1,4 @@
-Forrige: [Initial configuration](https://github.com/Thomilist/division-result-bridge/wiki/Indledende-konfiguration)
+Forrige: [Indledende konfiguration](https://github.com/Thomilist/division-result-bridge/wiki/Indledende-konfiguration)
 
 ---
 
