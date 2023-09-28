@@ -1,6 +1,14 @@
-Welcome to the `division-result-bridge` documentation. The pages here serve as a usage guide for division match organisers.
+🇩🇰 [*Læs denne side på dansk...*](https://github.com/Thomilist/division-result-bridge/wiki/Oversigt)
+
+---
+
+Welcome to the `division-result-bridge` documentation. The pages here serve as a usage guide for the program aimed at division match organisers. If you're new here, but you'd like to give `division-result-bridge` a try, I suggest you read the pages in order, starting from [Getting started](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started). This will take you all the way from initial installation to execution on the day of the event.
 
 * [Getting started](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started)
+* [Install the client](https://github.com/Thomilist/division-result-bridge/wiki/Install-the-client)
+* [Initial configuration](https://github.com/Thomilist/division-result-bridge/wiki/Initial-configuration)
+* [Create your competition](https://github.com/Thomilist/division-result-bridge/wiki/Create-your-competition)
+* More to come...
 
 # Motivation
 
