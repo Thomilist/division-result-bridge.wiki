@@ -18,4 +18,4 @@ Klienten kan selv tjekke, om der er en ny version tilgængelig. Dette sker autom
 
 ---
 
-Næste: [Forbind til serveren](https://github.com/Thomilist/division-result-bridge/wiki/Forbind-til-serveren)
+Næste: [Indledende konfiguration](https://github.com/Thomilist/division-result-bridge/wiki/Indledende-konfiguration)
