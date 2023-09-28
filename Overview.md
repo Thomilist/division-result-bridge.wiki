@@ -2,7 +2,7 @@
 
 ---
 
-Welcome to the `division-result-bridge` documentation. The pages here serve as a usage guide for the program aimed at division match organisers. If you're new here, but you'd like to give `division-result-bridge` a try, I suggest you read the pages in order, starting from [Getting started](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started). This will take you all the way from initial installation to execution on the day of the event.
+Welcome to the `division-result-bridge` documentation. The pages here serve as a usage guide for the program aimed at division match organisers. If you're new here, but you'd like to give `division-result-bridge` a try, I suggest you read the introduction series in order, starting from [Getting started](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started). This will take you all the way from initial installation to execution on the day of the event.
 
 * [Getting started](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started)
 * [Install the client](https://github.com/Thomilist/division-result-bridge/wiki/Install-the-client)
