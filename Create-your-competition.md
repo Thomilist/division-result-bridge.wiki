@@ -12,7 +12,7 @@ Double-check that you have the correct web server address. Then, click the `Crea
 
 It presents a single field for you to fill out: the password. You will need this password whenever you wish to modify the competition on the server, such as changing metadata or uploading results. Choose carefully, as it cannot be changed later.
 
-⚠️ **Do note that the password is handled in plain text. At no point is it encrypted - neither in transit nor in storage. The password therefore contributes *nothing* to security, and it is critical - *more so than usual* - that you do *not* reuse a password from a different service. Its *only* purpose is to prevent accidental access to a competition.**
+⚠️ **Do note that the password is handled in plain text. *At no point* is it encrypted - neither in transit nor in storage. The password therefore contributes *nothing* to security, and it is critical - *more so than usual* - that you do *not* reuse a password from a different service. Its *only* purpose is to prevent accidental access to a competition.**
 
 Once a password has been entered, you can request a competition ID from the server. If successful, the server will create a new competition in its database with an available ID and set its password to the one you provided. Then, it returns the new competition's ID to you through a second dialog:
 
@@ -48,7 +48,7 @@ Save the division. It should now show up in the table. If you event is host to m
 
 It is not strictly necessary to define the divisions fully right away (the division editor will let you save a division with nothing but the ID), and you can always edit or delete a division later: Simply click on a row in the division table and use the `Edit` and `Delete` buttons. However, any incomplete division will prevent the client from creating and uploading results.
 
-## liveresultat.orientering.se
+## Class results
 
 You may wish to publish class results live as well, and for that, [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en) is still the way to go. To reduce the number of links you need to hand out, you can pass the competition ID from your event on [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en) to a field in the web server pane. A non-zero value here prompts the server to create a prominent, orange button on the competition page, which links to the class results. As a side note, the link in the field label can be used to open class results as well; it changes when you change the ID.
 
@@ -56,7 +56,7 @@ You may wish to publish class results live as well, and for that, [liveresultat.
 
 All that is required to transfer your newly-entered metadata to the server is a single press of the `Update Metadata` button. This will send a request to the server containing all the metadata currently held by the main window. This includes the data specified in the Competition and Divisions panes, as well as the [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en) competition ID. Try it! The server should respond back with the new competition metadata wrapped up in JSON syntax. You can then use the `View In Browser` button to have a look at the competition page on the server.
 
-# Visibility
+## Visibility
 
 Oh no! Your competition page displays nothing but a disappointing message? To be honest, I knew that would happen, but I led you astray in order to illustrate the visibility setting. There are three visibility levels:
 
