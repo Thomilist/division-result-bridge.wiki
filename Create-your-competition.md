@@ -1,3 +1,7 @@
+🇩🇰 [*Læs denne side på dansk...*](https://github.com/Thomilist/division-result-bridge/wiki/Opret-din-konkurrence)
+
+---
+
 Previous: [Initial configuration](https://github.com/Thomilist/division-result-bridge/wiki/Initial-configuration)
 
 ---
