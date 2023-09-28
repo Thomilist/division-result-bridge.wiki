@@ -1,3 +1,7 @@
+🇬🇧 [*Read this page in English*](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started)
+
+---
+
 Er du arrangør af en divisionsmatch i dansk orientering, og ønsker du at udgive divisionsresultater live og online? Så er du kommet til det rigtige sted!
 
 # Terminologi
@@ -24,7 +28,7 @@ Yderligere krav omfatter:
 
 Klienten optager selv mindre end 100 MB lagerplads, og midlertidige filer under kørsel bidrager minimalt hertil. Hvis logfiler gemmes, afhænger pladskravet af brugen af klienten, men under normale omstændigheder fylder logfiler meget lidt.
 
-Klienten bruger internetforbindelse til at uploade resultater til serveren. Det er selvfølgelig rarest med en stabil forbindelse, men udfald behøver ikke at skabe problemer. Hvis forbindelsen svigter og en upload mislykkes, vil de seneste resultater blot blive forsinket, indtil forbindelse genoprettes. Klienten behøver heller ikke at køre på en computer med en offentligt synlig IP-adresse. Den kan eksempelvis køre over mobildata bag [CGNAT](https://en.wikipedia.org/wiki/Carrier-grade_NAT), som ofte er nødvendigt til orienteringsstævner.
+Klienten bruger internetforbindelsen til at uploade resultater til serveren. Det er selvfølgelig rarest med en stabil forbindelse, men udfald behøver ikke at skabe problemer. Hvis forbindelsen svigter og en upload mislykkes, vil de seneste resultater blot blive forsinket, indtil forbindelse genoprettes. Klienten behøver heller ikke at køre på en computer med en offentligt synlig IP-adresse. Den kan eksempelvis køre over mobildata bag [CGNAT](https://en.wikipedia.org/wiki/Carrier-grade_NAT), som ofte er nødvendigt til orienteringsstævner.
 
 Hvis din computers processor ikke understøtter x86_64 direkte, kan klienten muligvis køres via emulering. Ellers er koden frit tilgængelig, så du kan kompilere den med en C++ compiler, der passer til din processors arkitektur.
 
