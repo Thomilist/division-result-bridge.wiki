@@ -8,7 +8,7 @@ Forrige: [Installer klienten](https://github.com/Thomilist/division-result-bridg
 
 Åbn klienten. Du bør blive mødt med et vindue, som ser nogenlunde sådan ud:
 
-![Klientens hovedvindue](https://github.com/Thomilist/division-result-bridge/assets/66553086/d3644b4a-dd45-4fe3-aa67-5d422b1ff99b)
+![Klientens hovedvindue](https://github.com/Thomilist/division-result-bridge/assets/66553086/6d77f6df-c83e-4b97-b0c0-f21dc5fe6679)
 
 Dette er klientens hovedvindue, hvorfra det meste foregår. Den er opdelt i seks paneler: Competition, Divisions, Web Server, Local Configuration, Run og Log. Lad dig ikke bekymre af advarslen om `Invalid Path` i loggen; den tager vi senere. Først og fremmest fokuserer vi på Web Server-panelet.
 
