@@ -1,4 +1,4 @@
-🇬🇧 [*Read this page in English*](https://github.com/Thomilist/division-result-bridge/wiki/Install-the-client)
+*🇩🇰 Dansk | 🇬🇧 [English](https://github.com/Thomilist/division-result-bridge/wiki/Install-the-client)*
 
 Forrige: [Kom i gang](https://github.com/Thomilist/division-result-bridge/wiki/Kom-i-gang)
 
