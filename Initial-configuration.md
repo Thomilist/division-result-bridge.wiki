@@ -8,9 +8,9 @@ Previous: [Install the client](https://github.com/Thomilist/division-result-brid
 
 Open the client. You should see a window looking something like this:
 
-![The main window of the client](https://github.com/Thomilist/division-result-bridge/assets/66553086/d3644b4a-dd45-4fe3-aa67-5d422b1ff99b)
+![The main window of the client](https://github.com/Thomilist/division-result-bridge/assets/66553086/6d77f6df-c83e-4b97-b0c0-f21dc5fe6679)
 
-This is the client's main window, where most of the action happens. It consists of six panes: Competition, Divisions, Web Server, Local Configuration, Run and Log. Don't worry about the `Invalid Path` warning in the log; we'll get to that in just a moment. For now, let's focus our attention on the Web Server pane.
+This is the client's main window, where most of the action happens. It consists of six panes: Competition, Divisions, Web Server, Local Configuration, Update Results and Log. Don't worry about the `Invalid Path` warning in the log; we'll get to that in just a moment. For now, let's focus our attention on the Web Server pane.
 
 # Connect to the server
 
