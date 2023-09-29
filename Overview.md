@@ -1,4 +1,4 @@
-🇩🇰 [*Læs denne side på dansk...*](https://github.com/Thomilist/division-result-bridge/wiki/Oversigt)
+*🇩🇰 [Dansk](https://github.com/Thomilist/division-result-bridge/wiki/Oversigt) | 🇬🇧 English*
 
 ---
 
