@@ -1,4 +1,4 @@
-🇩🇰 [*Læs denne side på dansk...*](https://github.com/Thomilist/division-result-bridge/wiki/Opret-din-konkurrence)
+*🇩🇰 [Dansk](https://github.com/Thomilist/division-result-bridge/wiki/Opret-din-konkurrence) | 🇬🇧 English*
 
 Previous: [Initial configuration](https://github.com/Thomilist/division-result-bridge/wiki/Initial-configuration)
 
