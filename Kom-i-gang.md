@@ -1,4 +1,4 @@
-🇬🇧 [*Read this page in English*](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started)
+*🇩🇰 Dansk | 🇬🇧 [English](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started)*
 
 ---
 
