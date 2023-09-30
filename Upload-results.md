@@ -14,7 +14,7 @@ You will need your competition to have courses, classes and participants, but fo
 
 To prepare for testing, **first create a backup of your MeOS competition**, because we don't want fake results in the real competition. I would also suggest closing the competition, then importing the newly-created backup and adding "TEST" or similar to the name. That way, you not only have the exported backup, but also two separate entries within MeOS: the clean, real competition and a duplicate for testing.
 
-In your MeOS test competition, navigate to the `Services` tab. Open the `Punching Test` service, choose how frequently new results should be generated, and start the service. Do *not* use the test race generation feature, as results from generated test races are unlikely to be relevant for division matches. Next... Well, that's it, actually. You should see a steady stream of fake results being created.
+In your MeOS test competition, navigate to the `Services` tab. Open the `Punching Test` service, choose how frequently new results should be generated, and start the service. Do *not* use the test race generation feature, as results from generated test races are unlikely to be relevant for division matches. Next... Well, that's it, actually. You should see a steady stream of fake results being created. In fact, you may want to stop it again for a moment while you carry on reading.
 
 # The update process
 
