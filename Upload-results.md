@@ -56,7 +56,7 @@ If the update timer is running, but you need to make adjustments to the configur
 
 As loosely mentioned earlier, errors during the update process will cause it to cancel prematurely, also resetting the difference check. However, this does not affect the update timer. If started, it will continue running and resetting as usual, triggering a new update process whenever it runs out. Therefore, intermittent problems such as connection dropouts do not require manual intervention in the client.
 
-# Removing fake results
+# Removing results
 
 
 
