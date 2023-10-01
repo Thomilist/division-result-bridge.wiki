@@ -8,7 +8,7 @@ Previous: [Initial configuration](https://github.com/Thomilist/division-result-b
 
 No two competitions on the same server share the same competition ID. It is a unique identifier, which is used every time the competition is referenced: from first creation, through metadata and result uploads, to viewing in the browser. You do not choose the competition ID yourself. Instead, the server assigns you an available one upon request.
 
-Double-check that you have the correct web server address. Then, click the `Create New` button. A small dialog should open:
+Double-check that you have the correct division result server address. Then, head to the Competition menu and select `Create new competition`. A small dialog should open:
 
 ![The competition creation dialog](https://github.com/Thomilist/division-result-bridge/assets/66553086/c1e8bd87-121f-4a04-9d09-a8e338a32af0)
 
@@ -28,9 +28,9 @@ Alright, so your competition exists now - and that's about it, really. Not parti
 
 ## Competition
 
-Start by providing it with a name and specifying the organiser. These will both be shown to users, so a little attention to detail is in order. Then, choose the date of the competition. Again sticking to [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) guidelines, the date is formatted as `yyyy-MM-dd`.
+Start by providing it with a name and specifying the organiser in the Competition pane. These will both be shown to users, so a little attention to detail is in order. Then, choose the date of the competition. Again sticking to [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) guidelines, the date is formatted as `yyyy-MM-dd`.
 
-Competitions on the front page of the server will be sorted according the their dates, and when one or more competitions have a date matching the current date of the server, these will populate an additional Live Today list at the top of the front page. Do note that the current date of the server may deviate from the date at the competition location due to time zones and server time configuration. Additionally, unnamed competitions do not appear on the front page.
+Competitions on the front page of the server will be sorted according the their dates, and when one or more competitions have a date matching the current date of the server, these will populate an additional Live Today list at the top of the front page. Be sure to select a time zone corresponding to the location of the competition, as this tells the server when exactly the competition day begins and ends. Additionally, unnamed competitions do not appear on the front page.
 
 ## Divisions
 
@@ -46,13 +46,13 @@ Finally, the path to the division configuration file should be specified. This i
 
 ⚠️ **Be careful not to change layout settings in the division configurations, as the server-side styling is *only* compatible with the default layout settings. In particular, no stylesheet should be specified, and the `Blå overskrifter` layout *must* be used. It is recommended that you reserve your division configuration files *exclusively* for the `division-result-bridge` client, creating separate copies for *any* other uses such as printing or file exports. The layout settings may be located under a Print menu, but they don't *just* apply to printing!**
 
-Save the division. It should now show up in the table. If you event is host to multiple competitions, keep adding more until they are all represented.
+Save the division. It should now show up in the table. If you event is host to multiple divisions, keep adding more until they are all represented.
 
 It is not strictly necessary to define the divisions fully right away (the division editor will let you save a division with nothing but the ID), and you can always edit or delete a division later: Simply click on a row in the division table and use the `Edit` and `Delete` buttons. However, any incomplete division will prevent the client from creating and uploading results.
 
 ## Class results
 
-You may wish to publish class results live as well, and for that, [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en) is still the way to go. To reduce the number of links you need to hand out, you can pass the competition ID from your event on [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en) to a field in the web server pane. A non-zero value here prompts the server to create a prominent, orange button on the competition page, which links to the class results. As a side note, the link in the field label can be used to open class results as well; it changes when you change the ID.
+You may wish to publish class results live as well, and for that, [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en) is still the way to go. To reduce the number of links you need to hand out, you can pass the competition ID from your event on [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en) to a field in the Online pane. A non-zero value here prompts the server to create a prominent, orange button on the competition page, which links to the class results. As a side note, the link in the field label can be used to open class results as well; it changes when you change the ID.
 
 # Push changes to the server
 
@@ -86,7 +86,7 @@ Whenever you close the client, all settings are saved automatically. Competition
 
 ## Manual exports
 
-The automatic saves are convenient, but they are bound to one device. What if you wish to transfer a configuration to another computer? Sure, you could manually redo the whole setup using the original as a reference, but that's slow and error-prone. Instead, head to the `File` menu in the top left. You should see two items under this menu, `Import configuration` and `Export configuration`, and they do exactly what their names would suggest.
+The automatic saves are convenient, but they are bound to one device. What if you wish to transfer a configuration to another computer? Sure, you could manually redo the whole setup using the original as a reference, but that's slow and error-prone. Instead, head to the `Competition` menu in the top left. You should see the items `Import configuration` and `Export configuration` under this menu, and they do exactly what their names would suggest.
 
 Let's select `Export configuration`. You'll be asked to choose a destination on your filesystem and a name for your configuration file. Any location that the client has write permissions for will suffice. I suggest placing it with your other event files. Once you hit `Save`, a JSON file with your configuration will be written. Not *all* settings are saved in this way, however. Things like window geometry and logging options are omitted, as these are bound to users and computers more so than competitions. If you want to see exactly what the configuration file contains, feel free to open it with a plain text editor or even a browser. Just be careful not to edit the file, as it's only intended to be written and loaded by the client - even small changes may cause errors when loaded.
 
