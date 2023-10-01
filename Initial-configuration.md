@@ -59,7 +59,7 @@ Let's wrap up the log description with an example. Recall when we tested the con
 
 The first line contains `2023-09-27 21:03:18`, which is of course the timestamp.
 
-The second line is the status line, which reads `Web Server / Test: 404 Not Found`. Breaking it down, we get source: `Web Server`, action: `Test`, and result: `404 Not Found`. When we pressed the `Test` button, we sent an HTTP request to the division result server or web server. The web server's response is what produced the log message, so the source is `Web Server`. It served our `Test` request, hence the action being `Test`. And lastly, the server responded with a standard HTTP status, in this case `404 Not Found`.
+The second line is the status line, which reads `Web Server / Test: 404 Not Found`. Breaking it down, we get source: `Web Server`, action: `Test`, and result: `404 Not Found`. When we pressed the `Test` button, we sent an HTTP request to the web server. The web server's response is what produced the log message, so the source is `Web Server`. It served our `Test` request, hence the action being `Test`. And lastly, the server responded with a standard HTTP status, in this case `404 Not Found`.
 
 The third line is the message, which provides us with a slightly more detailed explanation wrapped up in JSON syntax: `{"message":"No competition exists with ID 0"}`. This is the server's reason for responding with a `404 Not Found`: The requested competition simply doesn't exist. Not yet, anyways...
 
