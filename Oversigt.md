@@ -8,6 +8,7 @@ Velkommen til dokumentationen for `division-result-bridge`. Her kan du finde inf
 * [Installer klienten](https://github.com/Thomilist/division-result-bridge/wiki/Installer-klienten)
 * [Indledende konfiguration](https://github.com/Thomilist/division-result-bridge/wiki/Indledende-konfiguration)
 * [Opret din konkurrence](https://github.com/Thomilist/division-result-bridge/wiki/Opret-din-konkurrence)
+* [Upload resultater](https://github.com/Thomilist/division-result-bridge/wiki/Upload-resultater)
 * Flere på vej...
 
 # Motivation
