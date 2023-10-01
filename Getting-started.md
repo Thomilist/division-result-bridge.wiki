@@ -6,7 +6,7 @@ Are you organising a Danish orienteering division match, and do you want to publ
 
 # Terminology
 
-The pages here describe `division-result-bridge`, which is the client component in a client-server solution, with the server being [division-result-server](https://github.com/Thomilist/division-result-server). From here on out, `division-result-bridge` will be referred to as the *client*, and `division-result-server` as the *server*.
+The pages here describe `division-result-bridge`, which is the client component in a client-server solution, with the server being [division-result-server](https://github.com/Thomilist/division-result-server). From here on out, `division-result-bridge` will be referred to as the *client*, and `division-result-server` as the *server* or *web server*.
 
 The client is used by the division match organiser to orchestrate the production of division results, and to communicate with the server for event configuration and upload of results. The server stores competition data, including metadata and results, and hosts a web application that runners and other interested parties can use to view the results.
 
