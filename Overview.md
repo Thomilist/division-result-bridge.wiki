@@ -8,6 +8,7 @@ Welcome to the `division-result-bridge` documentation. The pages here serve as a
 * [Install the client](https://github.com/Thomilist/division-result-bridge/wiki/Install-the-client)
 * [Initial configuration](https://github.com/Thomilist/division-result-bridge/wiki/Initial-configuration)
 * [Create your competition](https://github.com/Thomilist/division-result-bridge/wiki/Create-your-competition)
+* [Upload results](https://github.com/Thomilist/division-result-bridge/wiki/Upload-results)
 * More to come...
 
 # Motivation
