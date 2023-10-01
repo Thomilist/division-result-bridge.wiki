@@ -28,7 +28,7 @@ Konkurrencen eksisterer nu på serveren, men indtil videre er der ikke rigtig no
 
 ## Konkurrencen
 
-Det er muligt at hente konkurrencens navn, arrangør og dato direkte fra MeOS. Vælg blot `Import metadata from MeOS` under Competition-menuen. Kun felter, som er defineret i MeOS, vil blive overskrevet i klienten.
+Det er muligt at hente konkurrencens navn, arrangør og dato direkte fra MeOS, hvis informationsserveren kører. Vælg blot `Import metadata from MeOS` under Competition-menuen. Kun værdier fra felter, som er udfyldt i MeOS, vil overskrive værdier i klienten.
 
 Ellers starter vi i Competition-panelet. Udfyld felterne Name og Organiser med henholdsvis stævnets og arrangørens navn. De bliver vist til brugerne, så det er tilladt at gøre sig lidt umage. Vælg herefter konkurrencens dato. Vi følger stadig retningslinjerne fra [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html), så formatet er `yyyy-MM-dd`.
 
