@@ -34,7 +34,7 @@ Upon receiving the request, the server then validates the (insecure) credentials
 
 # Actually update results
 
-Head down to the `Update Results` pane. Here, you'll find a single setting to set the update interval and a few buttons to control the action. They do *roughly* what you'd expect, but we'll go over them anyways.
+Head down to the `Update Results` pane. Here, you'll find a single setting to set the update interval and a few buttons to control the action. They do *roughly* what you'd expect, but we'll go over them just to be safe.
 
 There are two modes of operation. With the `Run Once` button, you can trigger a single run of the update process. This is useful for a quick test or to upload results from a specific state of the competition, such as the initial, empty state or at the end of the competition once all complaints have been taken care of.
 
@@ -58,7 +58,13 @@ As loosely mentioned earlier, errors during the update process will cause it to 
 
 # Removing results
 
+So you've been a good organiser and have just finished a thorough round of testing? Excellent! Technically, you're all set now. As soon as the competition begins and you start uploading *real* results, the fake ones will all be gone. Still, you may want to remove them in advance. After all, people might check out the page if you publish a link, and some of them may start to wonder if something has gone wrong or if you can somehow see into the future (most likely the former). To remove the fake results (or real ones, for that matter), you have three options:
 
+The first is to simply set the competition to `PRIVATE` and create a new one, linking to that one instead. I would not recommend this, as you can more easily achieve this outcome in another way.
+
+The second is to open your real (and blank, as far as results are concerned) MeOS competition. Start the information server, then run a single result update. This will overwrite the results on the competition page, showing all classes empty and with zero points scored in this round. Doing it this way leaves the page in a nice, initial state, displaying a bit of context for the divisions, such as the clubs involved and the outcomes of any previous matches in the season.
+
+The final (and easiest) method is to use the `Delete Results` button in the Online pane. As its name would suggest, it simply deletes the results of all divisions in this competition on the server - at least if you confirm your decision in the ensuing dialog box. After this, it's as if you never uploaded results to the competition in the first place (essentially equivalent to the first method). A clean slate, yes, but do note that this replaces the results content with a frowny face.
 
 ---
 
