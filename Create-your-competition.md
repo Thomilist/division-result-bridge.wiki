@@ -8,7 +8,7 @@ Previous: [Initial configuration](https://github.com/Thomilist/division-result-b
 
 No two competitions on the same server share the same competition ID. It is a unique identifier, which is used every time the competition is referenced: from first creation, through metadata and result uploads, to viewing in the browser. You do not choose the competition ID yourself. Instead, the server assigns you an available one upon request.
 
-Double-check that you have the correct division result server address. Then, head to the Competition menu and select `Create new competition`. A small dialog should open:
+Double-check that you have the correct division result server address. Then, head to the Competition menu in the top left corner and select `Create new competition`. A small dialog should open:
 
 ![The competition creation dialog](https://github.com/Thomilist/division-result-bridge/assets/66553086/c1e8bd87-121f-4a04-9d09-a8e338a32af0)
 
