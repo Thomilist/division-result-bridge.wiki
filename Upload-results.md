@@ -38,7 +38,7 @@ Head down to the `Update Results` pane. Here, you'll find a single setting to se
 
 There are two modes of operation. With the `Run Once` button, you can trigger a single run of the update process. This is useful for a quick test or to upload results from a specific state of the competition, such as the initial, empty state or at the end of the competition once all complaints have been taken care of.
 
-To run the update process on a schedule, however, you use the `Start` and `Stop` buttons. Pressing `Start` will trigger the update process immediately and start the update timer. Once the timer expires, the update process is triggered again, and the timer is reset. This continues until the `Stop` button is pressed, after which no new update processes are started. However, to prevent the client from landing in an undefined state, the `Stop` button does *not* cancel ongoing updates. Likewise, it is recommended to stop the timer and wait for any updates to complete before closing the client.
+To run the update process on a schedule, however, you use the `Start` and `Stop` buttons. Pressing `Start` will trigger the update process immediately and start the update timer. Once the timer expires, the update process is triggered again, and the timer starts over. This cycle continues until the `Stop` button is pressed, after which no new update processes are started. However, to prevent the client from landing in an undefined state, the `Stop` button does *not* cancel ongoing updates. Likewise, it is recommended to stop the timer and wait for any updates to complete before closing the client.
 
 ## Update interval
 
