@@ -8,7 +8,7 @@ Forrige: [Indledende konfiguration](https://github.com/Thomilist/division-result
 
 Hver konkurrence på den samme server skal have et unikt konkurrence-ID. Det benyttes hver eneste gang, der refereres til konkurrencen, lige fra oprettelse, til opdatering af metadata og resultater, og ved visning i browseren. Derfor kan du ikke selv vælge din konkurrences ID. Det er derimod serveren, som tildeler dig et.
 
-Dobbelttjek at du har den korrekte webserveradresse. Klik dernæst på `Create New`-knappen. Du skulle gerne få vist en lille dialogboks:
+Dobbelttjek at du har den korrekte webserveradresse. Bevæg dig dernæst op til Competition-menuen og vælg `Create new competition`. Du skulle gerne få vist en lille dialogboks:
 
 ![Dialog til oprettelse af konkurrence](https://github.com/Thomilist/division-result-bridge/assets/66553086/c1e8bd87-121f-4a04-9d09-a8e338a32af0)
 
@@ -28,9 +28,11 @@ Konkurrencen eksisterer nu på serveren, men indtil videre er der ikke rigtig no
 
 ## Konkurrencen
 
-Vi starter i Competition-panelet. Udfyld felterne Name og Organiser med henholdsvis stævnets og arrangørens navn. De bliver vist til brugerne, så det er tilladt at gøre sig lidt umage. Vælg herefter konkurrencens dato. Vi følger stadig retningslinjerne fra [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html), så formatet er `yyyy-MM-dd`.
+Det er muligt at hente konkurrencens navn, arrangør og dato direkte fra MeOS. Vælg blot `Import metadata from MeOS` under Competition-menuen. Kun felter, som er defineret i MeOS, vil blive overskrevet i klienten.
 
-Konkurrencer på serverens forside vil blive sorteret efter dato, og hvis en eller flere konkurrencers datoer svarer til den aktuelle dato, vil de blive vist i en ekstra Live Today liste øverst på forsiden. Vær dog opmærksom på, at serverens dato ikke nødvendigvis stemmer overens med datoen på stævnets beliggenhed, da både tidszoner og serverens tidskonfiguration kan skabe forskydninger. Derudover bliver konkurrencer uden navn slet ikke vist på forsiden.
+Ellers starter vi i Competition-panelet. Udfyld felterne Name og Organiser med henholdsvis stævnets og arrangørens navn. De bliver vist til brugerne, så det er tilladt at gøre sig lidt umage. Vælg herefter konkurrencens dato. Vi følger stadig retningslinjerne fra [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html), så formatet er `yyyy-MM-dd`.
+
+Konkurrencer på serverens forside vil blive sorteret efter dato, og hvis en eller flere konkurrencers datoer svarer til den aktuelle dato, vil de blive vist i en ekstra Live Today liste øverst på forsiden. Sørg for at vælge den tidszone, som passer til konkurrencens placering, da serveren benytter den til helt præcist at afgøre, hvornår konkurrencedagen starter og slutter. Derudover bliver konkurrencer uden navn slet ikke vist på forsiden.
 
 ## Divisioner
 
@@ -86,7 +88,7 @@ Når du lukker klienten, bliver alle indstillinger automatisk gemt, inklusive ko
 
 ## Manuel eksport
 
-Den automatiske lagring er bekvem, men den rækker ikke ud over den enkelte computer. Hvad gør du så, hvis du vil overføre en konfiguration til en anden computer? Tjo, du kunne jo selvfølgelig "kopiere" opsætningen manuelt ved at bruge originalen som reference, men det er langsomt og risikerer fejl. I stedet bør du bevæge dig op i venstre hjørne, hvor der under `File`-menuen findes to handlinger: `Import configuration` og `Export configuration`. Ikke overraskende kan de bruges til import og eksport af konfigurationsfiler.
+Den automatiske lagring er bekvem, men den rækker ikke ud over den enkelte computer. Hvad gør du så, hvis du vil overføre en konfiguration til en anden computer? Tjo, du kunne jo selvfølgelig "kopiere" opsætningen manuelt ved at bruge originalen som reference, men det er langsomt og risikerer fejl. I stedet bør du bevæge dig op i venstre hjørne, hvor der under `Competition`-menuen findes handlingerne `Import configuration` og `Export configuration`. Ikke overraskende kan de bruges til import og eksport af konfigurationsfiler.
 
 Lad os starte med at vælge `Export configuration`. Vælg en destination på filsystemet og giv filen et navn. Det kan være enhver placering, som klienten har skriverettigheder til, men det giver god mening at placere filen sammen med andre stævnerelevante filer. Med et klik på `Save` bliver en JSON-fil med din konfiguration genereret. Den indeholder dog ikke *alle* indstillinger. Ting some vinduets geometri og logningsindstillinger gemmes ikke heri, da de har mere med brugeren eller computeren at gøre end med konkurrencen. Hvis du vil se, hvad konfigurationsfilen helt præcist indeholder, kan du åbne den med en teksteditor eller endda en browser. Bare sørg for, at du ikke redigerer filen, da den kun er tiltænkt skrivning og læsning via klienten - selv små fejl kan forårsage fejl ved indlæsning.
 
