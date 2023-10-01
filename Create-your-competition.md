@@ -28,7 +28,9 @@ Alright, so your competition exists now - and that's about it, really. Not parti
 
 ## Competition
 
-Start by providing it with a name and specifying the organiser in the Competition pane. These will both be shown to users, so a little attention to detail is in order. Then, choose the date of the competition. Again sticking to [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) guidelines, the date is formatted as `yyyy-MM-dd`.
+The client is able to fetch the competition's name, organiser and date directly from MeOS, provided the information server is running. To do so, simply select `Import metadata from MeOS` under the Competition menu. Only values from fields that are not empty in MeOS will overwrite values in the client.
+
+Otherwise, start by providing the competition with a name and specifying the organiser in the Competition pane. These will both be shown to users, so a little attention to detail is in order. Then, choose the date of the competition. Again sticking to [ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html) guidelines, the date is formatted as `yyyy-MM-dd`.
 
 Competitions on the front page of the server will be sorted according the their dates, and when one or more competitions have a date matching the current date of the server, these will populate an additional Live Today list at the top of the front page. Be sure to select a time zone corresponding to the location of the competition, as this tells the server when exactly the competition day begins and ends. Additionally, unnamed competitions do not appear on the front page.
 
