@@ -8,13 +8,13 @@ Forrige: [Installer klienten](https://github.com/Thomilist/division-result-bridg
 
 Åbn klienten. Du bør blive mødt med et vindue, som ser nogenlunde sådan ud:
 
-![Klientens hovedvindue](https://github.com/Thomilist/division-result-bridge/assets/66553086/6d77f6df-c83e-4b97-b0c0-f21dc5fe6679)
+![Klientens hovedvindue](https://github.com/Thomilist/division-result-bridge/assets/66553086/aab94def-801f-4247-a837-8a36068a759d)
 
-Dette er klientens hovedvindue, hvorfra det meste foregår. Den er opdelt i seks paneler: Competition, Divisions, Web Server, Local Configuration, Update Results og Log. Lad dig ikke bekymre af advarslen om `Invalid Path` i loggen; den tager vi senere. Først og fremmest fokuserer vi på Web Server-panelet.
+Dette er klientens hovedvindue, hvorfra det meste foregår. Den består af en menulinje øverst med menuerne Competition og Help, samt seks paneler: Competition, Divisions, Online, Local, Update Results og Log. Lad dig ikke bekymre af advarslen om `Invalid Path` i loggen; den tager vi senere. Først og fremmest fokuserer vi på Online-panelet.
 
 # Forbind til serveren
 
-Web Server-panelet indeholder felter og knapper, som relaterer til elementerne på internettet. Feltet Web server address angiver adressen til webserveren, hvor resultaterne vises. Feltet skulle gerne være fyldt ud på forhånd med et forslag, og hvis du er heldig, fører den foreslåede adresse til en [division-result-server](https://github.com/Thomilist/division-result-server). Det kan vi finde ud af med det samme ved at trykke på `Test`-knappen. Serveren skulle så helst svare med statussen `404 Not Found` og fortælle os, at der ikke findes nogen konkurrence med ID 0:
+Online-panelet indeholder felter og knapper, som relaterer til elementerne på internettet. Feltet Division result server address angiver adressen til webserveren, hvor resultaterne vises. Feltet skulle gerne være fyldt ud på forhånd med et forslag, og hvis du er heldig, fører den foreslåede adresse til en [division-result-server](https://github.com/Thomilist/division-result-server). Det kan vi finde ud af med det samme ved at trykke på `Test`-knappen. Serveren skulle så helst svare med statussen `404 Not Found` og fortælle os, at der ikke findes nogen konkurrence med ID 0:
 
 ![Serveren svarer med 404 Not Found](https://github.com/Thomilist/division-result-bridge/assets/66553086/c6a66697-a9e7-46e8-aa6a-c5460b3e7456)
 
@@ -24,13 +24,13 @@ Skulle du derimod modtage status og besked i stil med `Request Failed` og `could
 
 # Lokal konfiguration
 
-Når du har etableret kontakt til en server, kan du gå videre til Local Configuration-panelet. 
+Når du har etableret kontakt til en server, kan du gå videre til Local-panelet. 
 
 Det første felt heri angiver klientens "working directory" - arbejdsmappen. Tryk på `...`-knappen ved siden af feltet og navigér til den mappe, du vil bruge til dette. Klienten kommer til at skrive midlertidige filer og logfiler her, so vælg en mappe, hvor programmet har skrivetilladelse. Jeg foreslår at oprette en ny mappe specifikt til formålet, så eksisterende filer ikke fejlagtigt overskrives - eksempelvis en mappe på skrivebordet eller ved siden af andre filer til divisionsmatchen.
 
 Det næste felt fortæller klienten, hvor den kan finde en installation af [Divisionsmatchberegning](https://github.com/AndersKlinting/divisionsmatchberegning). Kontrollér først, at du har den korrekte version af `Divisionsmatchberegning` installeret, så pointberegningen følger det aktuelle reglement. Tryk derefter på `...`-knappen og navigér til `Divisionsmatch.exe`. Det løser også `Invalid Path`-problemet, som vi blev advaret om tidligere.
 
-Det sidste felt i Local Configuration-panelet indikerer, hvor klienten kan kontakte [MeOS' informationsserver](https://www.melin.nu/meos/en/show.php?base=4200&id=4242). Klienten bruger nemlig informationsserverens API til at hente resultater fra MeOS. Informationsserveren startes i MeOS fra din konkurrences Autofunktioner-fane. Hvis informationsserveren og klienten kører på samme computer, så bør standardindstillingerne virke helt uden firewallkonfiguration. I så fald kan den foreslåede adresse (`http://localhost:2009/meos`) benyttes. Informationsserveren kan dog køres på enhver computer, der kan tilgås via det lokale netværk eller endda internettet, men det kræver muligvis yderligere netværkskonfiguration.
+Det sidste felt i Local-panelet indikerer, hvor klienten kan kontakte [MeOS' informationsserver](https://www.melin.nu/meos/en/show.php?base=4200&id=4242). Klienten bruger nemlig informationsserverens API til at hente resultater fra MeOS. Informationsserveren startes i MeOS fra din konkurrences Autofunktioner-fane. Hvis informationsserveren og klienten kører på samme computer, så bør standardindstillingerne virke helt uden firewallkonfiguration. I så fald kan den foreslåede adresse (`http://localhost:2009/meos`) benyttes. Informationsserveren kan dog køres på enhver computer, der kan tilgås via det lokale netværk eller endda internettet, men det kræver muligvis yderligere netværkskonfiguration.
 
 # Logning
 
