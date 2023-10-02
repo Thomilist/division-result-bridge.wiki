@@ -12,7 +12,7 @@ Horsens OK's event in Barrit in September of 2023, which hosted the second and t
 
 # Analytics
 
-First a sort of disclaimer about personal data, since analysis data on online services can be a lot of things these days...
+First a sort of disclaimer about personal data, since analysis data from online services can be a lot of things these days...
 
 ## Personal data
 
