@@ -8,9 +8,9 @@ Previous: [Getting started](https://github.com/Thomilist/division-result-bridge/
 
 Installing the client is a bit primitive, but very easy.
 
-First, head over to the [release page](https://github.com/Thomilist/division-result-bridge/releases/latest/) to download the latest release. A ZIP-file with a name starting with `division-result-bridge` should be available under Assets:
+First, head over to the [release page](https://github.com/Thomilist/division-result-bridge/releases/latest/) to download the latest release. A ZIP-file with a name starting with `division-result-bridge` should be available under Assets at the bottom of the page (most of the release description has been omitted on the image for clarity):
 
-<img width=800 src="https://github.com/Thomilist/division-result-bridge/assets/66553086/493ee34d-9554-464d-8f7a-4e56d1058809" alt="Example of release page. Arrow pointing to the ZIP-file that should be downloaded">
+![Example of release page. Arrow pointing to the ZIP-file that should be downloaded](https://github.com/Thomilist/division-result-bridge/assets/66553086/80937e6b-b7cc-4417-b6e5-cf8242fcf091)
 
 Extraction of the ZIP-file yields a single folder, which contains the client program `division-result-bridge.exe` and all of its dependencies. You can place this folder anywhere you like, even on a USB flash drive. To run the client, simply open `division-result-bridge.exe`. For convenience, you may want to create a shortcut to it.
 
