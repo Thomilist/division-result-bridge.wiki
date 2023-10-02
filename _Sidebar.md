@@ -5,6 +5,7 @@
     * [Indledende konfiguration](https://github.com/Thomilist/division-result-bridge/wiki/Indledende-konfiguration)
     * [Opret din konkurrence](https://github.com/Thomilist/division-result-bridge/wiki/Opret-din-konkurrence)
     * [Upload resultater](https://github.com/Thomilist/division-result-bridge/wiki/Upload-resultater)
+    * [Analyse](https://github.com/Thomilist/division-result-bridge/wiki/Analyse)
 * 🇬🇧 [English](https://github.com/Thomilist/division-result-bridge/wiki/Overview)
   * Introduction series
     * [Getting started](https://github.com/Thomilist/division-result-bridge/wiki/Getting-started)
@@ -12,3 +13,4 @@
     * [Initial configuration](https://github.com/Thomilist/division-result-bridge/wiki/Initial-configuration)
     * [Create your competition](https://github.com/Thomilist/division-result-bridge/wiki/Create-your-competition)
     * [Upload results](https://github.com/Thomilist/division-result-bridge/wiki/Upload-results)
+    * [Analytics](https://github.com/Thomilist/division-result-bridge/wiki/Analytics)
