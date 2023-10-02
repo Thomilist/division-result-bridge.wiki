@@ -58,7 +58,7 @@ Som det blev antydet tidligere, vil opdateringsprocessen blive afbrudt i tilfæl
 
 # Fjernelse af resultater
 
-Har du været en god arrangør og testet på livet løs? Glimrende! Så er du teknisk set klar nu. Så snart konkurrencen starter, og rigtige resultater uploades, vil de falske resultater alle sammen forsvinde. Alligevel kan det dog være rart at fjerne dem på forhånd. Folk kigger jo måske på konkurrencesiden, hvis et link dertil offentliggøres, og så vil nogen måske undres over resultaterne. Hvor kommer de fra? Er der mon sket en fejl? Har arrangøren set fremtiden? For at fjerne falske (eller ægte) resultater, har du heldigvis tre muligheder:
+Har du været en god arrangør og testet på livet løs? Glimrende! Så er du teknisk set klar nu. Så snart konkurrencen starter, og rigtige resultater uploades, vil de falske resultater alle sammen forsvinde. Alligevel kan det dog være rart at fjerne dem på forhånd. Folk kigger jo måske på konkurrencesiden, hvis et link dertil offentliggøres, og så vil nogen måske undres over resultaterne. Hvor kommer de fra? Er der mon sket en fejl? Har arrangøren set fremtiden? For at fjerne falske (eller ægte) resultater har du heldigvis tre muligheder:
 
 Den første mulighed er at sætte konkurrencens synlighed til `PRIVATE` og derefter oprette en ny, for så at uddele et link til den nye i stedet for. Det anbefaler jeg dog ikke, for det kan lettere opnås med den tredje mulighed.
 
