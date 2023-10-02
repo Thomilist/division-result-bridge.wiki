@@ -68,4 +68,4 @@ The third (and easiest) method is to use the `Delete Results` button in the Onli
 
 ---
 
-Next: []()
+Next: [Analysis](https://github.com/Thomilist/division-result-bridge/wiki/Analysis)
