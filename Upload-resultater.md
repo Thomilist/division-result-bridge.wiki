@@ -68,4 +68,4 @@ Den tredje mulighed er den letteste, for her skal du blot trykke på `Delete Res
 
 ---
 
-Næste: []()
+Næste: [Analyse](https://github.com/Thomilist/division-result-bridge/wiki/Analyse)
