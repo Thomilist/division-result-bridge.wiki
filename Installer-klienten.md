@@ -10,7 +10,7 @@ Klientens installationsproces er lidt primitiv, men den er ganske simpel.
 
 Start med at hente den seneste version fra [release-siden](https://github.com/Thomilist/division-result-bridge/releases/latest/). Rul ned til Assets, hvor der gerne skulle være en ZIP-fil, hvis navn begynder med `division-result-bridge` (for overskuelighedens skyld er det meste af udgivelsens beskrivelse udeladt på billedet):
 
-![Eksempel af release-siden. En pil peger på ZIP-filen, der skal downloades](https://github.com/Thomilist/division-result-bridge/assets/66553086/0c88b08b-530c-461f-b120-2921d35e96fe)
+![Eksempel af release-siden. En pil peger på ZIP-filen, der skal downloades](https://github.com/Thomilist/division-result-bridge/assets/66553086/80937e6b-b7cc-4417-b6e5-cf8242fcf091)
 
 Udpakning af ZIP-filen resulterer i en enkelt mappe, som indeholder klientprogrammet `division-result-bridge.exe` og en række softwarepakker, som programmet skal bruge for at køre. Mappens placering er helt op til dig - den kan endda lægges på et USB-drev. For at køre klienten, skal du blot åbne `division-result-bridge.exe`. Det kan være rart at oprette en genvej dertil. 
 
