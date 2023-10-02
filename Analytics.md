@@ -22,7 +22,7 @@ Beyond this, no personal data, [sensitive](https://commission.europa.eu/law/law-
 
 ## Data for you
 
-Right then, user tracking is out, but what about those page visits? Those are accessed via a simple API, which the client handles with a press of the `Fetch Analytics` button in the Online pane. The following fields are included in the response:
+Right then... User tracking is out, but what about those page visits? Those are accessed via a simple API, which the client handles with a press of the `Fetch Analytics` button in the Online pane. The following fields are included in the response:
 
 | Field              | Details |
 | ------------------ | ------- |
