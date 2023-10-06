@@ -58,7 +58,7 @@ Du vil formentlig også gerne offentliggøre klasseresultater live, og til det b
 
 # Overfør ændringer til serveren
 
-Alt det nye metadata kan overføres til konkurrencen på serveren med et enkelt klik på `Update Metadata`-knappen. Dermed sendes en anmodning til serveren, som indeholder alt det metadata, der i øjeblikket vises i hovedvinduet, herunder data angivet i Competition- og Divisions-panelerne, samt konkurrence-ID'et til [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en). Prøv det! Server skulle gerne svare tilbage med den opdaterede konkurrences metadata pakket ind i JSON-syntaks. Så kan du se dine ændringer i browseren ved at trykke på `View In Browser`-knappen.
+Alt det nye metadata kan overføres til konkurrencen på serveren med et enkelt klik på `Update Metadata`-knappen. Dermed sendes en anmodning til serveren, som indeholder alt det metadata, der i øjeblikket vises i hovedvinduet, herunder data angivet i Competition- og Divisions-panelerne, samt konkurrence-ID'et til [liveresultat.orientering.se](https://liveresultat.orientering.se/index.php?lang=en). Prøv det! Serveren skulle gerne svare tilbage med den opdaterede konkurrences metadata pakket ind i JSON-syntaks. Så kan du se dine ændringer i browseren ved at trykke på `View In Browser`-knappen.
 
 ## Synlighed
 
