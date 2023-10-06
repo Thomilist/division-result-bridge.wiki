@@ -26,7 +26,7 @@ Skulle du derimod modtage status og besked i stil med `Request Failed` og `could
 
 Når du har etableret kontakt til en server, kan du gå videre til Local-panelet. 
 
-Det første felt heri angiver klientens "working directory" - arbejdsmappen. Tryk på `...`-knappen ved siden af feltet og navigér til den mappe, du vil bruge til dette. Klienten kommer til at skrive midlertidige filer og logfiler her, so vælg en mappe, hvor programmet har skrivetilladelse. Jeg foreslår at oprette en ny mappe specifikt til formålet, så eksisterende filer ikke fejlagtigt overskrives - eksempelvis en mappe på skrivebordet eller ved siden af andre filer til divisionsmatchen.
+Det første felt heri angiver klientens "working directory" - arbejdsmappen. Tryk på `...`-knappen ved siden af feltet og navigér til den mappe, du vil bruge til dette. Klienten kommer til at skrive midlertidige filer og logfiler her, så vælg en mappe, hvor programmet har skrivetilladelse. Jeg foreslår at oprette en ny mappe specifikt til formålet, så eksisterende filer ikke fejlagtigt overskrives - eksempelvis en mappe på skrivebordet eller ved siden af andre filer til divisionsmatchen.
 
 Det næste felt fortæller klienten, hvor den kan finde en installation af [Divisionsmatchberegning](https://github.com/AndersKlinting/divisionsmatchberegning). Kontrollér først, at du har den korrekte version af `Divisionsmatchberegning` installeret, så pointberegningen følger det aktuelle reglement. Tryk derefter på `...`-knappen og navigér til `Divisionsmatch.exe`. Det løser også `Invalid Path`-problemet, som vi blev advaret om tidligere.
 
